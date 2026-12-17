@@ -25,7 +25,7 @@ export default ({ config }: ConfigContext): ExpoConfig => {
   return {
     ...config,
     name: name,
-    version: "1.0.1", // Automatically bump your project version with `npm version patch`, `npm version minor` or `npm version major`.
+    version: "1.0.2", // Bump when native changes require a new EAS Update runtime.
     slug: PROJECT_SLUG, // Must be consistent across all environments.
     orientation: "portrait",
     userInterfaceStyle: "automatic",
@@ -55,7 +55,7 @@ export default ({ config }: ConfigContext): ExpoConfig => {
     updates: {
       url: `https://u.expo.dev/${EAS_PROJECT_ID}`,
     },
-    runtimeVersion: "appVersion",
+    runtimeVersion: { policy: "appVersion" },
 
     extra: {
       eas: {

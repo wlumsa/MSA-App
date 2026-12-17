@@ -134,7 +134,7 @@ export default function RootLayout() {
     <>
     <AnalyticsProvider>
       <QueryClientProvider client={queryClient}>
-        <StatusBar backgroundColor="#F8F5FF" barStyle="dark-content" />
+        <StatusBar barStyle="dark-content" />
         <GestureHandlerRootView style={{ flex: 1, backgroundColor: "" }}>
           <Drawer
             screenOptions={({ navigation }) => ({
